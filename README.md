@@ -1,28 +1,40 @@
-# Hunter Style Fallout 76 Mod Creator
+# Hunter Style Mod Creator
 
-**Fallout 76 Animation Tool**
+**Official companion tool for Hunter Style – Lowered Weapons and Quick Draw (Fallout 76).**
 
-Hunter Style Mod Creator is a desktop application designed to simplify the creation, configuration, and installation of Fallout 76 animation modifications.
+Hunter Style Mod Creator is a dedicated desktop application developed to configure and create custom BA2 archives for the **Hunter Style – Lowered Weapons and Quick Draw** mod.
 
-Developed by **shinegod7**.
+The application provides an easy way to select animation configurations, customize optional tweaks, and build a personalized setup.
+
+An important feature is compatibility with **Better Weapon Viewmodels**, a separate third-party Fallout 76 mod. Hunter Style Mod Creator supports working with its animation structure, allowing users to configure Hunter Style alongside Better Weapon Viewmodels.
 
 ## Features
 
-- Fallout 76 animation mod management.
-- Animation replacement tools.
-- BA2 archive creation.
-- Built-in mod configuration and presets.
+- **Lowered Weapons** — configure the lowered weapon animation setup.
+- **Quick Draw** — configure the faster weapon handling setup.
+- **Complete** — combine both Hunter Style features.
+- **Custom Setup** — choose individual options.
+- **Better Weapon Viewmodels Compatibility** — support for the third-party mod.
+- **Optional Tweaks** — Holstered Sprint Hands, Quick Use, Quick Pipboy, and Quick Power Armor.
+- **BA2 Creation** — generate a customized Fallout 76 archive.
+- **Saved Presets** — save and reuse personal configurations.
+- **Animation Cache** — reuse processed game data to improve performance.
+
+## Requirements
+
+- Windows 10/11 (64-bit).
+- Fallout 76.
 
 ## Source Code
 
-This repository contains the source code for Hunter Style Mod Creator.
+This repository contains the source code and build configuration for Hunter Style Mod Creator.
 
-## Build Instructions
+## Development & Credits
 
-Build instructions and required dependencies will be documented here.
+**Project creator and developer:** shinegod7
 
-## Credits
+**AI development assistance:** ChatGPT by OpenAI — assistance with programming, debugging, optimization, and development.
 
-Developed by shinegod7.
+**Third-party compatibility:** Better Weapon Viewmodels.
 
 Copyright © 2026 shinegod7.
